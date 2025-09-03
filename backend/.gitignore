@@ -1,0 +1,41 @@
+# Maven
+/target/
+**/target/
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/
+
+# IntelliJ / IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Java
+*.class
+
+# Spring Boot
+*.jar
+*.war
+*.orig
+
+# Others
+bin/
+/build/
+**/build/

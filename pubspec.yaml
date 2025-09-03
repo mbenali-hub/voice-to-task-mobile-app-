@@ -1,0 +1,27 @@
+name: voice_to_tasks
+version: 1.0.0+1
+description: A voice-to-task Flutter app with audio recording and backend integration.
+
+publish_to: 'none'
+
+environment:
+  sdk: ">=2.17.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_sound: ^9.2.13
+  permission_handler: ^11.3.0
+  http: ^1.2.1
+  path_provider: ^2.1.2
+
+  # The following adds the Cupertino Icons font to your application.
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true 
